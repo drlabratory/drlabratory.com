@@ -37,7 +37,7 @@ abstract: Cryptococcus neoformans (Cn) is a pathogenic yeast and the cause of cr
   males. This could be related to differential expression of cryptococcal virulence
   genes and capsule metabolism, changes in Cn phagocytosis and increased death of
   Cn-infected macrophages.
-featured: false
+featured: true
 publication: '*PLoS One*'
 ---
 

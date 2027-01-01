@@ -48,7 +48,7 @@ local_business_type = ""
 org_name = ""
 
 # Description for social sharing and search engines. If undefined, superuser role is used in place.
-description = ""
+description = "Jeramia Ory is a biochemist and educator at WashU Medicine in St. Louis whose work spans teaching, mentorship, faculty development, and access to STEM and health careers."
 
 ############################
 ## Site Features
@@ -281,4 +281,4 @@ plugins_js  = []
 ## Icon Pack Extensions
 ############################
 [icon.pack]
-  ai = false  # Academicons icon pack https://jpswalsh.github.io/academicons/
+  ai = true  # Academicons icon pack https://jpswalsh.github.io/academicons/

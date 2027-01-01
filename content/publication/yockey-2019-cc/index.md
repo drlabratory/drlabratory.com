@@ -45,7 +45,7 @@ abstract: Rhodotorula yeasts are pink, encapsulated basidiomycetes isolated from
   could inform the design and use of future antifungal drugs. The generation of an
   antibody specific to Rhodotorula fungi could be a useful diagnostic tool, and this
   work presents the first mention of such in the literature.
-featured: false
+featured: true
 publication: '*mSphere*'
 tags:
 - '"Cryptococcus; Rhodotorula; capsule; cell wall integrity"'

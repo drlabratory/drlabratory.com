@@ -10,7 +10,7 @@ authors:
 superuser: true
 
 # Role/position
-role: Assistant Professor, Education Specialist
+role: Assistant Professor and Education Specialist
 
 # Organizations/Affiliations
 organizations:
@@ -22,20 +22,24 @@ organizations:
   url: "https://diversity.med.wustl.edu"
 
 # Short bio (displayed in user profile at end of posts)
-bio: I am interested in addressing how systemic oppression impacts health.
+bio: Biochemist and educator working on teaching, mentorship, and access to STEM and health careers.
 
 interests:
-- Teaching and Professional Development
-- Social Justice / Anti-Racism
-- Data Analytics
-- Bioinformatics / Genomics
+- Biochemistry and medical education
+- Equity-centered mentoring
+- Inclusive teaching and faculty development
+- Social justice and anti-racism
+- Pathways into STEM and health careers
+- Genomics and data science
 
 education:
   courses:
   - course: PhD in Biochemistry
     institution: University of Minnesota
+    year: 1998
   - course: BS in Biochemistry 
-    institution: University of Nebraska
+    institution: University of Nebraska, Lincoln
+    year: 1992
 
 # Social/Academic Networking
 # For available icons, see: https://sourcethemes.com/academic/docs/page-builder/#icons
@@ -45,8 +49,8 @@ social:
 - icon: envelope
   icon_pack: fas
   link: '#contact'  # For a direct email link, use "mailto:test@example.org".
-- icon: fa-bluesky
-  icon_pack: fa-brands
+- icon: bluesky  # Drawn in assets/scss/custom.scss; Font Awesome 5 has no Bluesky icon.
+  icon_pack: fab
   link: https://bsky.app/profile/drlabratory.com
 - icon: linkedin
   icon_pack: fab
@@ -72,7 +76,10 @@ email: ""
 # - Researchers
 # - Visitors
 ---
+I'm a biochemist who helps people teach, mentor, and learn science well. At Washington University School of Medicine in St. Louis, I teach medical and graduate students in Biochemistry & Molecular Biophysics, and I design professional development for faculty, staff, and trainees in the Office of Diversity, Equity & Inclusion.
 
-Jeramia Ory is an Assistant Professor in the Department of Biochemistry and Molecular Biophysics and an Education Specialist in the Office of Diversity, Equity, and Inclusion at the Washington University School of Medicine in St. Louis. As a [Certified Diversity Facilitrainer](https://www.nccjstl.org/facilitrainer-certification-program), he develops and facilitates multiple identity experiences for academic and non-profit organizations. In addition, as a science faculty member, he brings a unique academic teaching and research lens to his practice of equity and inclusion facilitation. He is committed to teaching, learning, and dismantling all forms of systemic oppression in our society.
+Before WashU, I spent more than fifteen years teaching undergraduate and professional students, building courses from Genetics to Data Science and running a student research lab on how the fungal pathogen *Cryptococcus neoformans* handles copper. I bring that teaching and research background to my work as a [Certified Diversity Facilitrainer](https://www.nccjstl.org/facilitrainer-certification-program), and I'm committed to teaching, learning, and dismantling all forms of systemic oppression.
 
-Before moving to WashU, he taught at the undergraduate and professional levels for over fifteen years. His classes include Biochemistry, Genetics, Molecular Biology, and Introduction to Data Science. His scientific research interests include the role of metal ions in fungal pathogenesis, fungal response to high metal levels in the soil, and bioinformatic characterization of mitochondrial heteroplasmy.
+I'm also Chair of the St. Louis Section of the American Chemical Society and Board President of Black Girls Do STEM. Away from work, I'm usually cooking or woodworking.
+
+[Download my CV](/files/cv.pdf) or [get in touch](#contact).

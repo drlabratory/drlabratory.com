@@ -4,7 +4,6 @@ date: '2008-01-01'
 publishDate: '2020-10-15T16:27:09.079554Z'
 authors:
 - Jeramia Ory
-- Jeramia Ory
 publication_types:
 - '2'
 abstract: ''

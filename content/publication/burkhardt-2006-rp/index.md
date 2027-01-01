@@ -5,15 +5,12 @@ date: '2006-10-01'
 publishDate: '2020-10-15T16:27:09.415940Z'
 authors:
 - Kyle Burkhardt
-- Jeramia J Ory
 - Bohdan Schneider
 - Jeramia J Ory
-- Kyle Burkhardt
-- Bohdan Schneider
 publication_types:
 - '2'
 abstract: ''
-featured: false
+featured: true
 publication: '*PLoS Comput. Biol.*'
 ---
 

@@ -14,15 +14,6 @@ authors:
 - Pierre Legrain
 - Frederic Colland
 - Gabriel Waksman
-- Laurent Terradot
-- Nathan Durnell
-- Min Li
-- Ming Li
-- Jeremiah Ory
-- Agnes Labigne
-- Pierre Legrain
-- Frederic Colland
-- Gabriel Waksman
 publication_types:
 - '2'
 abstract: 'We have investigated a large set of interactions from the Helicobacter

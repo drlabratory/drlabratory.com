@@ -21,7 +21,7 @@ abstract: Cryptococcus neoformans is an opportunistic fungal pathogen responsibl
   serotype A, contrasting with other available promoters. These plasmids therefore
   offer efficient and regulated expression for both serotypes A and D, and should
   be valuable tools for the C. neoformans research community.
-featured: false
+featured: true
 publication: '*Yeast*'
 tags:
 - '"Cation Transport Proteins; Copper; Cryptococcus neoformans; Fungal Proteins; Gene
