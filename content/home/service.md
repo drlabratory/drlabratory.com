@@ -12,7 +12,7 @@ subtitle = ""
 Board President, 2026 – present; Board Member since 2024
 
 **American Chemical Society, St. Louis Section**<br>
-Chair-Elect, 2026 – present; previously Councilor and Chair of Publicity & Public Relations
+Chair, 2027 – present; previously Chair-Elect (2026), Councilor (2022 – 2025), and Chair of Publicity & Public Relations (2022 – 2025)
 
 **American Chemical Society, national**<br>
 Committee on Minority Affairs, 2023 – present; Inclusion and Belonging Roundtable, 2025 – present

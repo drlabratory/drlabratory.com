@@ -80,6 +80,6 @@ I'm a biochemist who helps people teach, mentor, and learn science well. At Wash
 
 Before WashU, I spent more than fifteen years teaching undergraduate and professional students, building courses from Genetics to Data Science and running a student research lab on how the fungal pathogen *Cryptococcus neoformans* handles copper. I bring that teaching and research background to my work as a [Certified Diversity Facilitrainer](https://www.nccjstl.org/facilitrainer-certification-program), and I'm committed to teaching, learning, and dismantling all forms of systemic oppression.
 
-I'm also Board President of Black Girls Do STEM and hold leadership roles in the American Chemical Society. Away from work, I'm usually cooking or woodworking.
+I'm also Chair of the St. Louis Section of the American Chemical Society and Board President of Black Girls Do STEM. Away from work, I'm usually cooking or woodworking.
 
 [Download my CV](/files/cv.pdf) or [get in touch](#contact).
