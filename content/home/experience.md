@@ -3,7 +3,7 @@
 widget = "experience"  # See https://sourcethemes.com/academic/docs/page-builder/
 headless = true  # This file represents a page section.
 active = true  # Activate this widget? true/false
-weight = 30  # Order that this section will appear.
+weight = 60  # Order that this section will appear.
 
 title = "Experience"
 subtitle = ""
@@ -14,107 +14,94 @@ date_format = "Jan 2006"
 
 # Experiences.
 #   Add/remove as many `[[experience]]` blocks below as you like.
-#   Required fields are `title`, `company`, and `date_start`.
-#   Leave `date_end` empty if it's your current employer.
 #   Begin/end multi-line descriptions with 3 quotes `"""`.
-[[experience]]
-  title = "Certified Diversity Facilitrainer"
-  company = "NCCJ St. Louis"
-  company_url = "https://www.nccjstl.org/"
-  location = "St. Louis, MO"
-  date_start = "2018-01-22"
-  date_end = ""
-  description = """
-* Successfully completed the [Facilitrainer Certification Program](https://www.nccjstl.org/ftcp)
-* Co-designed and delivered the professional Social Awareness and Cultural Sensitivity co-curriculum at the University of Health Sciences and Pharmacy in St. Louis
-* Facilitated conversations about race as part of DAP's [Listen, Talk, Learn](https://dapinclusive.org/listen-talk-learn/) series
-* Co-designed and delivered a 3-day workshop about social identities and systems of oppression called "Building Inclusive Campuses" for St. Louis Community College board members, adminstration, faculty and staff
-"""
 
 [[experience]]
-  title = "Assistant Professor of Biochemistry and Molecular Biophysics"
-  company = "Washington University School of Medicine"
+  title = "Assistant Professor of Biochemistry & Molecular Biophysics"
+  company = "WashU Medicine"
   company_url = "https://biochem.wustl.edu/"
   location = "St. Louis, MO"
   date_start = "2023-12-01"
   date_end = ""
-  description = ""
+  description = """
+* Teach lipid metabolism and inborn errors of metabolism to first-year medical students
+* Designed and teach *Modeling Binding in Biochemical Systems* for graduate students
+* Chair the department's Committee on Engagement and Outreach
+"""
 
 [[experience]]
-  title = "DEI Education Specialist"
-  company = "Washington University School of Medicine"
+  title = "Education Specialist, Office of Diversity, Equity & Inclusion"
+  company = "WashU Medicine"
   company_url = "https://diversity.med.wustl.edu/"
   location = "St. Louis, MO"
   date_start = "2022-02-01"
   date_end = ""
   description = """
-* Scripted and produced the video “Why Are We Starting With Race?” in collaboration with the Instructional Design Studio in support of the Understanding Systemic Racism curriculum.
-* Automated retrieving, filtering, and analyzing all employee compliance data from Learn@Work.
-* Delivered Diversity 1.0 - 4.0 to faculty and staff at the School of Medicine.
-* Authored facilitation guides and SOPs to enable consistent training experiences across facilitators.
+* Design and lead workshops for faculty, staff, postdocs, and students across the School of Medicine
+* Co-designed mentoring sessions for the Pathways to Excellence Faculty Mentorship Certificate
+* Scripted and produced the video "Why Are We Starting With Race?" for the Understanding Systemic Racism curriculum
+"""
+
+[[experience]]
+  title = "Program Associate"
+  company = "NCCJ St. Louis"
+  company_url = "https://www.nccjstl.org/"
+  location = "St. Louis, MO"
+  date_start = "2020-06-01"
+  date_end = "2024-09-30"
+  description = """
+* Certified Diversity Facilitrainer (program completed 2019)
+* Co-designed and delivered "Building Inclusive Campuses," a 3-day workshop for St. Louis Community College leaders, faculty, and staff
 """
 
 [[experience]]
   title = "Associate Professor of Biochemistry"
-  company = "University of Health Sciences and Pharmacy in St. Louis"
+  company = "University of Health Sciences & Pharmacy in St. Louis"
   company_url = "https://www.uhsp.edu/"
   location = "St. Louis, MO"
-  date_start = "2015-08-17"
+  date_start = "2015-08-01"
   date_end = "2022-02-01"
   description = """
-* Research advisor, junior through Professional Year 4 students. 
-* Classes taught: Biochemistry, Molecular Biology and Genetics (PharmD Program), Introduction to Data Science, Introductory Chemistry
-* Undergraduate Health Professions Advisor
-* Chair, Undergraduate Admissions and Progressions
+* Developed courses in Biochemistry, Molecular Biology, Genetics, and Introduction to Data Science
+* Chaired the Health Professions Advisory and Undergraduate Admissions and Progressions committees
+* Received the 2019 Faculty Excellence Award
 """
 
 [[experience]]
-  title = "Assistant and Associate Professor of Biology"
+  title = "Assistant, then Associate Professor of Biology"
   company = "King's College"
   company_url = "https://www.kings.edu/"
   location = "Wilkes-Barre, PA"
   date_start = "2006-08-01"
   date_end = "2015-08-01"
   description = """
-* Research advisor, freshman through senior students
-* Classes taught  
-  - Genetics
-  - Biochemistry
-  - Cell and Molecular Biology
-  - Junior Research Seminar
-  - Bioinorganic Chemistry
-  - Human Genetics (Physician Assistant Program)
-* Health Professions Advisor
-* Chair, Academic and Professional Affairs Committee
+* Taught Genetics, Biochemistry, Systems Biology, and Medical Genetics, and mentored undergraduate theses
+* Chaired the Academic and Professional Affairs Committee
+* Also Adjunct Associate Professor of Computational Biology, Geisinger Commonwealth School of Medicine (2008 – 2015)
 """
 
 [[experience]]
   title = "Biochemical Information Specialist"
-  company = "Rutger's University"
+  company = "RCSB Protein Data Bank"
   company_url = "https://www.rcsb.org/"
   location = "Piscataway, NJ"
-  date_start = "2004-12-01"
+  date_start = "2004-10-01"
   date_end = "2006-08-01"
   description = """
-* Standardize the chemical information content of the PDB ligand database using a combination of commercially available libraries and open source tools.
-* Annotation of submitted macromolecular structures
-* Assurance of proper data structure
-* Author correspondence.
+* Annotated macromolecular structures and helped standardize the chemistry of the PDB ligand database
 """
 
 [[experience]]
-  title = "Postdoctoral Research Associate"
+  title = "Postdoctoral Fellow, then Research Associate"
   company = "Washington University School of Medicine"
   company_url = "https://medicine.wustl.edu/"
   location = "St. Louis, MO"
-  date_start = "1998-09-01"
+  date_start = "1998-10-01"
   date_end = "2004-10-01"
   description = """
-* Characterized a novel copper sensing and transport system in the pathogenic fungus *Cryptococcus neoformans*. 
-* Supervised the construction of molecular tools utilizing this system as an inducible promoter. 
-* Developed purification protocols, characterized and crystallized nucleotide sugar processing enzymes from the same organism.
-* As a member of a structural genomics team, purified and crystallized protein complexes associated with Helicobacter pylori pathogenicity islands.
-* Using NMR spectroscopy, designed millisecond timescale experiments (TROSY- CPMG) to study the dynamics of intestinal fatty acid binding protein mutants found in the human population. 
-* Established automatic scripts to streamline high volume data processing.
+* NIH F32 National Research Service Award fellow
+* Characterized copper sensing in *Cryptococcus neoformans* and built an inducible promoter system from it
+* Studied protein structure and dynamics by NMR and crystallography
 """
+
 +++

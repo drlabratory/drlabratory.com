@@ -5,15 +5,6 @@ date: '1997-04-01'
 publishDate: '2020-10-15T16:27:09.492827Z'
 authors:
 - J Ory
-- C Kane
-- M Simpson
-- L Banaszak
-- D Bernlohr
-- J Ory
-- C Kane
-- M Simpson
-- L Banaszak
-- D Bernlohr
 - C D Kane
 - M A Simpson
 - L J Banaszak

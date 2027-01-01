@@ -8,11 +8,6 @@ authors:
 - Jeramia J Ory
 - Guilhem Janbon
 - Tamara L Doering
-- I Bose
-- A Reese
-- J J Ory
-- G Janbon
-- T L Doering
 publication_types:
 - '2'
 abstract: ''
